@@ -1,6 +1,6 @@
 # Hi 👋, I'm Khalid Ibrahim
 
-### Computer Science & Engineering Graduate | Frontend & Fullstack Developer
+### Computer Science & Engineering Graduate
 
 I'm a recent Computer Science and Engineering graduate with a passion for building practical software applications. I enjoy working across the stack, from designing user interfaces to developing backend functionality and integrating databases and APIs.
 
@@ -66,7 +66,7 @@ A job application management platform that helps users organise applications, tr
 
 **Technologies:** TypeScript, Next.js, Supabase
 
-### SocialHub
+### [SocialHub](https://github.com/kha-ibr/SocialHub-backend)
 A fullstack social media application with a React frontend and Java Spring Boot backend. Includes database integration and functionality for sharing posts and images.
 
 **Technologies:** Java, Spring Boot, Spring Data JPA, PostgreSQL, React
